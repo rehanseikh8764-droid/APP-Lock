@@ -1,0 +1,6 @@
+{
+  "name": "AppGuard Pro",
+  "description": "Professional App Locker with Intruder Selfie and Biometric Security",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
